@@ -113,6 +113,7 @@ impl LocationandDirection {
 }
 
 pub fn run_day1() {
+    println!("--------------------- Day 1 ---------------------");
     let contents = helper_utils::read_data(1);
     // let contents = String::from("R8, R4, R4, R8");
     let instructions = contents.trim().split(',');
